@@ -1,0 +1,73 @@
+import { Separator } from "../ui/separator";
+import FooterLogo from "./FooterLogo";
+import facebook from "@/components/images/facebook.svg"
+import twitter from "@/components/images/twittter.svg"
+import insta from "@/components/images/insta.svg"
+import linkedIn from "@/components/images/linkedIn.png"
+import { Input } from "../ui/input";
+import { Button } from "../ui/button";
+import { ArrowRight } from "lucide-react";
+
+export default function Footer(){
+   return(
+        <div className="bg-[var(--as-black)] flex flex-col py-[44px] text-white">
+            <div className="px-[138px] mb-[38px]">
+                <div className="grid grid-cols-4 text-white text-left">
+                    <div className="flex flex-col gap-4" >
+                    <FooterLogo className="w-[126px] h-[126px]"/>
+                    <span className="-mt-[30px]">
+                            Spécialiste en réparation d'appareils électroniques. 
+                            Service professionnel, rapide et de confiance pour 
+                            tous vos appareils.
+                        </span> 
+                        <div  className="text-white flex gap-[10px] mt-[29px]">
+                            <img src={facebook} className=""/>
+                            <img src={twitter} className=""/>
+                            <img src={insta} className=""/>
+                            <img src={linkedIn} className=""/>
+                        </div>
+                    </div>
+                    <div className="flex flex-col justify-center gap-[20px] ml-[43px]">
+                        <div className="font-bold ">Lien rapide</div>
+                        <ul className="space-y-[12px]">
+                            <li>Acceuil</li>
+                            <li>Suivi de réparation</li>
+                            <li>Contact</li>
+                        </ul>
+                    
+                    </div>
+                <div className="flex flex-col justify-center gap-[20px]">
+                        <div className="font-bold">Nos services</div>
+                        <ul className="space-y-[12px]">
+                            <li>Réparation smartphones</li>
+                            <li>Réparation ordinateurs</li>
+                            <li>Réparation tablettes</li>
+                            <li>Service entreprises</li>
+                        </ul>
+                    </div>  
+                    <div className="flex flex-col justify-center gap-[12px]">
+                        <div className="font-bold">Souscrivez à la newsletter</div>
+                        <div className="relative">
+                        <Input className="bg-white" placeholder="votre adresse email"/>
+                        <Button className="bg-[var(--as-primary)] text-white absolute right-0 ">
+                                <ArrowRight/>
+                        </Button>
+                        </div>
+                    
+                    </div>
+                </div>
+           </div>
+           
+           <Separator/>
+           <div className="flex justify-between mt-[46px] mx-[138px]">
+                <div>&copy; 2025 <span className="font-bold">Dr Asuka</span>. Tous droits réservés.</div>
+                <ul className="flex space-x-[20px]">
+                    <li>Mentions légales </li>
+                    <li>CGU</li>
+                    <li>Confidentialité</li>
+                </ul>
+           </div>
+        </div>
+    )
+    
+}
