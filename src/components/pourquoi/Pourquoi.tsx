@@ -31,18 +31,22 @@ export default function Pourquoi(){
     ]
     return(
         <div className="grid grid-cols-2 ">
-            <div className='p-[45px] flex flex-col text-left mb-[50px]'>
+            <div className='pl-[90px] flex flex-col items-start '>
                  <div className='text-center'>
-                    <div className="text-4xl font-bold">Pourquoi <span className="text-[var(--as-primary)]">choisir</span>  Docteur Asuka ? </div>
-                    <div className="text-[var(--as-muted)]">Notre engagement : un service de qualité, transparent et rapide</div>
+                    <div className="text-3xl font-bold">Pourquoi <span className="text-[var(--as-primary)]">choisir</span>  Docteur Asuka ? </div>
+                    <div className="text-[var(--as-muted)] text-sm">Notre engagement : un service de qualité, transparent et rapide</div>
                 </div>
-                <div className="grid grid-cols-2 ">
-                    {components.map((component)=>(
-                      <PourquoiComponentFormat titre={component.titre} icon={component.icon} description={component.description}/>    
-                    ))}
+                <div className="grid grid-cols-2 mt-[50px] gap-[40px]">
+                    
+                    {components.map((component,index)=>{
+                        
+                        return (<div key={index} className={`${index===1 ? "row-span-2 flex flex-col justify-center":""} `}>
+                            <PourquoiComponentFormat titre={component.titre} icon={component.icon} description={component.description}/>    
+                        </div>
+                    )})}
                 </div>
             </div>
-            <div className='h-full flex flex-col justify-end overflow-hidden    '>
+            <div className='h-full flex flex-col justify-end items-end overflow-hidden w-full'>
                 <img src={image} alt="" className='rounded-tl-[150px]  w-[760px]' />           
             </div>
         </div>
