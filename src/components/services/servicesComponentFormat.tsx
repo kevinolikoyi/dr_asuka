@@ -10,6 +10,7 @@ interface ServiceComponentProps{
 
 export default function ServicesComponentFormat({title,number,description,icon}:ServiceComponentProps){
     return(
+        
         <div className="relative ">
             <div className="bg-[var(--as-primary)] text-white font-extrabold absolute w-[76px] h-[76px] rounded-full left-[179px] text-[21px] -top-[11px] pt-[17px] pl-[35px] pr-[19px] pb-[33px]">
                <span className="">{number}</span> 

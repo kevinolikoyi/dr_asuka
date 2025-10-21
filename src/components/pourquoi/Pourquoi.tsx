@@ -30,13 +30,13 @@ export default function Pourquoi(){
         }
     ]
     return(
-        <div className="grid grid-cols-2 ">
-            <div className='pl-[90px] flex flex-col items-start '>
-                 <div className='text-center'>
+        <div className="grid grid-cols-1 lg:grid-cols-2 ">
+            <div className='lg:pl-[90px] px-9 flex flex-col lg:items-start items-center lg:text-left text-center  py-[50px] lg:py-[100px] px-4 lg:px-0 gap-[40px]'>
+                 <div className='text-center '>
                     <div className="text-3xl font-bold">Pourquoi <span className="text-[var(--as-primary)]">choisir</span>  Docteur Asuka ? </div>
                     <div className="text-[var(--as-muted)] text-sm">Notre engagement : un service de qualité, transparent et rapide</div>
                 </div>
-                <div className="grid grid-cols-2 mt-[50px] gap-[40px]">
+                <div className="grid lg:grid-cols-2 mt-[50px] gap-[40px]">
                     
                     {components.map((component,index)=>{
                         
@@ -46,7 +46,7 @@ export default function Pourquoi(){
                     )})}
                 </div>
             </div>
-            <div className='h-full flex flex-col justify-end items-end overflow-hidden w-full'>
+            <div className='h-full flex flex-col justify-end items-end overflow-hidden w-full ml-12 mt-5'>
                 <img src={image} alt="" className='rounded-tl-[150px]  w-[760px]' />           
             </div>
         </div>

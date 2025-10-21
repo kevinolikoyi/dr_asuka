@@ -65,7 +65,7 @@ export default function CarouselComponentFormat({
   }, [active])
 
   return (
-    <div className="relative h-[672px] w-scree, overflow-hidden">
+    <div className="relative h-[672px] w-full overflow-hidden">
       {/* Image animée depuis le bas */}
       <motion.img
         src={Image}
@@ -79,7 +79,7 @@ export default function CarouselComponentFormat({
       {/* Texte animé depuis le haut */}
       <motion.div
         animate={textControls}
-        className="relative z-10 top-[248px] left-[149px] grid grid-flow-col grid-rows-3 gap-[25px] justify-items-start text-left text-white w-full max-w-[585px] font"
+        className="relative z-10 top-[180px] lg:top-[248px] mx-[70px] lg:left-[149px] grid grid-flow-col grid-rows-3 gap-[25px] justify-items-start text-left text-white lg:w-full lg:max-w-[585px] font"
       >
         <h1 className="text-4xl font-bold">{Titre}</h1>
         <div>{Description}</div>

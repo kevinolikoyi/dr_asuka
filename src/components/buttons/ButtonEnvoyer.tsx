@@ -13,7 +13,7 @@ export default function ButtonEnvoyez() {
   return (
     <motion.button
       onClick={handleClick}
-      className={`relative w-[144px] h-[52px] rounded-full flex items-center justify-center font-semibold text-white overflow-hidden`}
+      className={`relative w-[144px] h-[52px] rounded-[140px] flex items-center justify-center font-semibold text-white overflow-hidden `}
       animate={{
         backgroundColor: sent ? "#E70000" : "#000000", // rouge ou noir
         scale: sent ? 1.05 : 1,
@@ -39,9 +39,9 @@ export default function ButtonEnvoyez() {
 
       {/* Petit rond qui se déplace */}
      <motion.div
-        className="absolute w-[40px] h-[40px] bg-white rounded-full flex items-center justify-center"
+        className="absolute w-[46px] h-[46px] bg-white rounded-full flex items-center justify-center"
         animate={{
-          x: sent ? 44 : -44, // déplacement du rond
+          x: sent ? 45 : -45, // déplacement du rond
         }}
         transition={{
           type: "spring",

@@ -95,28 +95,31 @@ export default function Solution(){
     return(
         <section style={{backgroundImage:`url(${image})`}} className="bg-cover bg-center">
             <div className="flex flex-col pt-[153px] pb-[153px] items-center">
-                <div className="mb-[39px] w-[647px]">
-                    <div className="font-medium text-xl">Solutions pour <span className="text-[var(--as-primary)]">entreprises</span></div>
-                    <div className="text-[var(--as-muted)]">Des formules d'abonnement adaptées à vos besoins professionnels. Maintenance, réparation et support technique pour tous vos appareils.</div>
+                <div className="mb-[39px] w-[647px ] flex flex-col items-center gap-[13px] ">
+                    <div className="font-bold text-3xl">Solutions pour <span className="text-[var(--as-primary)]">entreprises</span></div>
+                    <div className="text-[var(--as-muted)] lg:w-[485px] ">Des formules d'abonnement adaptées à vos besoins professionnels. Maintenance, réparation et support technique pour tous vos appareils.</div>
                 </div>
               
-             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-[39px]">
-  {Packages.map((pack) => (
-    <div key={pack.titre} className="flex flex-col justify-end">
-      <PackagesFormat
-        titre={pack.titre}
-        description={pack.description}
-        prix={pack.prix}
-        periode={pack.periode}
-        condition={pack.condition}
-        details={pack.details}
-        poste={pack.poste}
-        populaire={pack.populaire}
-      />
-    </div>
-  ))}
-</div>
+             <div className="w-full overflow-x-auto py-2">
+                <div className="flex gap-4 px-4 lg:grid lg:grid-cols-4 lg:gap-4 lg:px-0">
+                    {Packages.map((pack) => (
+                        <div key={pack.titre} className="flex flex-col justify-end">
+                        <PackagesFormat
+                            titre={pack.titre}
+                            description={pack.description}
+                            prix={pack.prix}
+                            periode={pack.periode}
+                            condition={pack.condition}
+                            details={pack.details}
+                            poste={pack.poste}
+                            populaire={pack.populaire}
+                            
+                        />
+                        </div>
+                    ))}
+                </div>
+             </div>
             </div>
-        </section>
+        </section>  
     )
 }

@@ -7,7 +7,7 @@ interface PackagesProps extends Package{}
 
 export default function PackagesFormat({titre, description, prix, periode, condition, details, poste, populaire}:PackagesProps){
     return(
-        <div className="relative">
+        <div className={`relative ${populaire ?' mt-[39px]' :''}`}>
             {populaire && 
                 <div className="uppercase font-bold text-white bg-[var(--as-primary)] pb-[31px]  pt-[15px] rounded-t-[20px] absolute -top-12 w-full">{populaire}</div>
             }

@@ -52,11 +52,10 @@ export default function TemoignageCarousel() {
         <div className="relative px-4 pb-12">
             <Carousel
                 setApi={setApi}
-                
             >
-                    <CarouselContent>
+                    <CarouselContent className="-ml-4">
                         {Temoignages.map((temoignage)=>(
-                            <CarouselItem className="lg:basis-1/3 md:basis-1/2  pl-14">
+                            <CarouselItem className="lg:basis-1/3 md:basis-1/2 lg:pl-11 pl-4" key={temoignage.nom}>
                                 <TemoignageCarouselComponentFormat titre={temoignage.titre} profil={temoignage.profil} nom={temoignage.nom} citation={temoignage.citation} />
                             </CarouselItem>
                         ))}

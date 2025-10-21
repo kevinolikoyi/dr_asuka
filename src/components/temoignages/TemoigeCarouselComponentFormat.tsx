@@ -7,7 +7,7 @@ interface TemoignageCarouselComponentProps extends Temoignage{}
 
 export default function TemoignageCarouselComponentFormat({titre, citation, nom, profil}:TemoignageCarouselComponentProps) {
     return(         
-            <Card className="h-[244px] w-[325px] relative">
+            <Card className="h-[244px] lg:w-[325px] relative">
                 <CardContent className="">
                     <div className="h-[172px] grid text-left">
                         <div className="flex justify-between">
@@ -32,7 +32,7 @@ export default function TemoignageCarouselComponentFormat({titre, citation, nom,
                         </div>
                     </div>
                 </CardContent>
-                <RectangleVertical className="absolute w-[6px] h-[96px] bg-[var(--as-primary)] left-[320px] top-[74px] rounded-[20px] text-[var(--as-primary)]"/>
+                <RectangleVertical className="absolute w-[6px] h-[96px] bg-[var(--as-primary)] -right-1 lg:left-[320px] top-[74px] rounded-[20px] text-[var(--as-primary)]"/>
 
             </Card>
     

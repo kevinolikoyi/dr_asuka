@@ -10,12 +10,12 @@ import { ArrowRight } from "lucide-react";
 
 export default function Footer(){
    return(
-        <div className="bg-[var(--as-black)] flex flex-col py-[44px] text-white">
-            <div className="px-[138px] mb-[38px]">
-                <div className="grid grid-cols-4 text-white text-left">
+        <div className="bg-[var(--as-black)] flex flex-col py-[44px] text-white w-full">
+            <div className="lg:px-[138px]  px-[50px]  mb-[38px]">
+                <div className="grid grid-cols-1 gap-12 text-white text-left">
                     <div className="flex flex-col gap-4" >
-                    <FooterLogo className="w-[126px] h-[126px]"/>
-                    <span className="-mt-[30px]">
+                        <FooterLogo className="w-[126px] h-[126px]"/>
+                        <span className="-mt-[30px]">
                             Spécialiste en réparation d'appareils électroniques. 
                             Service professionnel, rapide et de confiance pour 
                             tous vos appareils.
@@ -27,7 +27,7 @@ export default function Footer(){
                             <img src={linkedIn} className=""/>
                         </div>
                     </div>
-                    <div className="flex flex-col justify-center gap-[20px] ml-[43px]">
+                    <div className="flex flex-col justify-start lg:justify-center gap-[20px] lg:ml-[43px]">
                         <div className="font-bold ">Lien rapide</div>
                         <ul className="space-y-[12px]">
                             <li>Acceuil</li>
@@ -59,9 +59,9 @@ export default function Footer(){
            </div>
            
            <Separator/>
-           <div className="flex justify-between mt-[46px] mx-[138px]">
+           <div className="flex flex-col items-start lg:flex-row lg:justify-between lg:mt-[46px] my-[48px] mx-[50px] lg:mx-[138px]">
                 <div>&copy; 2025 <span className="font-bold">Dr Asuka</span>. Tous droits réservés.</div>
-                <ul className="flex space-x-[20px]">
+                <ul className="flex flex-col items-start  lg:flex-row space-x-[20px]">
                     <li>Mentions légales </li>
                     <li>CGU</li>
                     <li>Confidentialité</li>

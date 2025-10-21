@@ -24,19 +24,19 @@ export default function services(){
         },
         {
           number:"03",
-          title:"Ordinateurs",
-          description:"Diagnostic, réparation hardware et software",
+          title:"Tablettes",
+          description:"Remplacement d'écrans, réparation de connecteurs",
           icon:<Monitor/>
         },
       
     ]
     return(
         <section className="gap-4 mb-[131px] mt-[73px] flex flex-col items-center">
-            <div>
+            <div className="flex flex-col lg:items-center lg:text-center  lg:w-[600px] w-[343px]">
                 <div className="text-3xl font-bold">Nos <span className="text-[var(--as-primary)]">services</span> de réparation</div>
                 <div className="text-[var(--as-muted)] mt-4">Nous intervenons sur tous types d'appareils électroniques avec des pièces de qualité.</div>
             </div>
-            <div className="flex gap-[125px] mt-[75px] items-stretch">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[125px] mt-[75px] items-stretch">
                 {components.map((component)=>(
                     <ServicesComponentFormat title={component.title} icon={component.icon} number={component.number} description={component.description}/>
                 ))}
