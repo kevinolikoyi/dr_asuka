@@ -116,7 +116,7 @@ export default function Solution(){
                     <div className="text-[var(--as-muted)] lg:w-[485px] ">Des formules d'abonnement adaptées à vos besoins professionnels. Maintenance, réparation et support technique pour tous vos appareils.</div>
                 </div>
               
-             <div className="w-full overflow-x-auto py-2 px-[70px] hidden">
+             <div className="w-full overflow-x-auto py-2 px-[70px] hidden md:flex">
                 <div className="flex gap-4 px-4 lg:grid lg:grid-cols-4 lg:gap-4 lg:px-0">
                     {Packages.map((pack) => (
                         <div key={pack.titre} className="flex flex-col justify-end">
@@ -134,7 +134,7 @@ export default function Solution(){
                     ))}
                 </div>       
              </div>
-             <div className="w-full py-2 items-center relative">
+             <div className="w-full py-2 items-center relative md:hidden">
                     <Carousel
                         setApi={setApi}
                     >
