@@ -37,17 +37,15 @@ export default function Pourquoi(){
                     <div className="text-[var(--as-muted)] text-sm">Notre engagement : un service de qualité, transparent et rapide</div>
                 </div>
                 <div className="grid lg:grid-cols-2 mt-[50px] gap-[40px]">
-                    
-                    {components.map((component,index)=>{
-                        
+                    {components.map((component,index)=>{                       
                         return (<div key={index} className={`${index===1 ? "row-span-2 flex flex-col justify-center":""} `}>
                             <PourquoiComponentFormat titre={component.titre} icon={component.icon} description={component.description}/>    
                         </div>
                     )})}
                 </div>
             </div>
-            <div className='h-full flex flex-col justify-end items-end overflow-hidden w-full ml-12 mt-5'>
-                <img src={image} alt="" className='rounded-tl-[150px]  w-[760px]' />           
+            <div className='h-full flex flex-col items-end overflow-hidden w-full  mt-50'>
+                <img src={image} alt="" className='lg:rounded-tl-[150px] lg:w-[760px] w-full' />           
             </div>
         </div>
     )

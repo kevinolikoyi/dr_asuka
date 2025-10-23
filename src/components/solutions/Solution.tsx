@@ -1,5 +1,8 @@
+import { useEffect, useState } from "react";
+import { Carousel, CarouselContent, CarouselItem, type CarouselApi } from "../ui/carousel";
 import PackagesFormat from "./PackagesFormat";
 import image from "@/components/images/ICONE_LOGO_DR-ASUKA-01 1.png"
+import { Circle } from "lucide-react";
 
 
 export type Package = {
@@ -92,33 +95,83 @@ export default function Solution(){
             }
         }
     ]
+    
+    const [api,setApi]=useState<CarouselApi>()
+    const [count, setCount] = useState<number>(0)
+    const [current,setCurrent]=useState<number>(0)
+    useEffect(()=>{
+        if (!api) {
+            return
+        }
+        setCount(api.scrollSnapList().length)
+        api.on("select", () => {
+            setCurrent(api.selectedScrollSnap())
+        })
+    },[api])
     return(
         <section style={{backgroundImage:`url(${image})`}} className="bg-cover bg-center">
             <div className="flex flex-col pt-[153px] pb-[153px] items-center">
-                <div className="mb-[39px] w-[647px ] flex flex-col items-center gap-[13px] ">
+                <div className="mb-[39px] lg:w-[647px] px-[70px] flex flex-col items-center gap-[13px] ">
                     <div className="font-bold text-3xl">Solutions pour <span className="text-[var(--as-primary)]">entreprises</span></div>
                     <div className="text-[var(--as-muted)] lg:w-[485px] ">Des formules d'abonnement adaptées à vos besoins professionnels. Maintenance, réparation et support technique pour tous vos appareils.</div>
                 </div>
               
-             <div className="w-full overflow-x-auto py-2">
+             <div className="w-full overflow-x-auto py-2 px-[70px] hidden">
                 <div className="flex gap-4 px-4 lg:grid lg:grid-cols-4 lg:gap-4 lg:px-0">
                     {Packages.map((pack) => (
                         <div key={pack.titre} className="flex flex-col justify-end">
-                        <PackagesFormat
-                            titre={pack.titre}
-                            description={pack.description}
-                            prix={pack.prix}
-                            periode={pack.periode}
-                            condition={pack.condition}
-                            details={pack.details}
-                            poste={pack.poste}
-                            populaire={pack.populaire}
-                            
-                        />
+                            <PackagesFormat
+                                titre={pack.titre}
+                                description={pack.description}
+                                prix={pack.prix}
+                                periode={pack.periode}
+                                condition={pack.condition}
+                                details={pack.details}
+                                poste={pack.poste}
+                                populaire={pack.populaire}
+                            />
                         </div>
                     ))}
-                </div>
+                </div>       
              </div>
+             <div className="w-full py-2 items-center relative">
+                    <Carousel
+                        setApi={setApi}
+                    >
+                        <CarouselContent>
+                            {Packages.map((pack) => (
+                                <CarouselItem key={pack.titre} className="flex flex-col justify-end items-center">
+                                        <PackagesFormat
+                                            titre={pack.titre}
+                                            description={pack.description}
+                                            prix={pack.prix}
+                                            periode={pack.periode}
+                                            condition={pack.condition}
+                                            details={pack.details}
+                                            poste={pack.poste}
+                                            populaire={pack.populaire}
+                                        />
+                                
+                                </CarouselItem>
+                            ))}
+                        </CarouselContent>
+                    </Carousel>
+                    <div className="absolute -bottom-2 left-1/2 z-20 flex -translate-x-1/2 gap-[5px]">
+                        {Array.from({ length: count }).map((_, index) => (
+                            <Circle
+                                key={index}
+                                onClick={() => {
+                                    api?.scrollTo(index)
+                                }}
+                                className={`h-4 cursor-pointer transition-all duration-200 ${
+                                    current === index
+                                        ? "fill-[var(--as-primary)] text-[var(--as-primary)] opacity-100 w-[28px] h-[8px] border-[var(--as-primary)] bg-[var(--as-primary)] rounded-lg"
+                                        : "fill-black text-black opacity-50 hover:opacity-80 w-[8px] h-[8px]"
+                                }`}
+                            />
+                        ))}
+                    </div>      
+                </div>
             </div>
         </section>  
     )

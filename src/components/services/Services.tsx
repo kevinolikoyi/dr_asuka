@@ -31,8 +31,8 @@ export default function services(){
       
     ]
     return(
-        <section className="gap-4 mb-[131px] mt-[73px] flex flex-col items-center">
-            <div className="flex flex-col lg:items-center lg:text-center  lg:w-[600px] w-[343px]">
+        <section className="gap-4 mb-[131px] mt-[73px] flex flex-col items-center px-[70px]">
+            <div className="flex flex-col lg:items-center lg:text-center  lg:w-[600px] w-full">
                 <div className="text-3xl font-bold">Nos <span className="text-[var(--as-primary)]">services</span> de réparation</div>
                 <div className="text-[var(--as-muted)] mt-4">Nous intervenons sur tous types d'appareils électroniques avec des pièces de qualité.</div>
             </div>

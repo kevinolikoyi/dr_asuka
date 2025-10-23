@@ -9,9 +9,9 @@ export default function PackagesFormat({titre, description, prix, periode, condi
     return(
         <div className={`relative ${populaire ?' mt-[39px]' :''}`}>
             {populaire && 
-                <div className="uppercase font-bold text-white bg-[var(--as-primary)] pb-[31px]  pt-[15px] rounded-t-[20px] absolute -top-12 w-full">{populaire}</div>
+                <div className="uppercase font-bold text-white bg-[var(--as-primary)] pb-[31px]  pt-[15px] rounded-t-[20px] absolute -top-12 w-[303px]">{populaire}</div>
             }
-            <Card className={`w-[303px] border relative rounded-[20px] ${populaire ? "border-[var(--as-primary)] mb-[140px] " : "border-[#DFADAD]"}`}>
+            <Card className={`w-[303px] border relative rounded-[20px] ${populaire ? "border-[var(--as-primary)] lg:mb-[140px] " : "border-[#DFADAD]"}`}>
                 {poste &&
                     <div className="bg-[#EEEEEE] rounded-tr-[20px] rounded-bl-[20px] w-[179px] absolute top-0 right-0">{poste}</div>
                 }
@@ -24,16 +24,14 @@ export default function PackagesFormat({titre, description, prix, periode, condi
                     <div>
                         <div className="font-bold">{details.title}</div>
                         <div className="ml-2 grid ">
-                        <ul className="space-y-2">
-                            {details.liste.map((detail)=>(
-                                <li className="flex items-start gap-2">
-                                    <img src={CheckCircle} className="w-5 h-5 mt-[2px]"/>
-                                    <span> {detail}</span>
-                                </li>
-                            ))}
-                        
-                        
-                        </ul>
+                            <ul className="space-y-2">
+                                {details.liste.map((detail)=>(
+                                    <li className="flex items-start gap-2">
+                                        <img src={CheckCircle} className="w-5 h-5 mt-[2px]"/>
+                                        <span> {detail}</span>
+                                    </li>
+                                ))}
+                            </ul>
 
                         </div>
                     </div>

@@ -12,7 +12,7 @@ export default function Footer(){
    return(
         <div className="bg-[var(--as-black)] flex flex-col py-[44px] text-white w-full">
             <div className="lg:px-[138px]  px-[50px]  mb-[38px]">
-                <div className="grid grid-cols-1 gap-12 text-white text-left">
+                <div className="grid grid-cols-1 lg:grid-cols-4 gap-12 text-white text-left">
                     <div className="flex flex-col gap-4" >
                         <FooterLogo className="w-[126px] h-[126px]"/>
                         <span className="-mt-[30px]">
@@ -59,9 +59,9 @@ export default function Footer(){
            </div>
            
            <Separator/>
-           <div className="flex flex-col items-start lg:flex-row lg:justify-between lg:mt-[46px] my-[48px] mx-[50px] lg:mx-[138px]">
+           <div className="flex flex-col items-start lg:flex-row lg:justify-between lg:mt-[46px] my-[48px] mx-[50px] lg:mx-[138px] gap-[20px]">
                 <div>&copy; 2025 <span className="font-bold">Dr Asuka</span>. Tous droits réservés.</div>
-                <ul className="flex flex-col items-start  lg:flex-row space-x-[20px]">
+                <ul className="flex flex-col items-start  lg:flex-row lg:space-x-[20px] space-y-[5px]">
                     <li>Mentions légales </li>
                     <li>CGU</li>
                     <li>Confidentialité</li>

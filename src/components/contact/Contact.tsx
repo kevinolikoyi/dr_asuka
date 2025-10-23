@@ -5,13 +5,13 @@ import locate from "@/components/images/Home Address.svg"
 
 export default function Contact(){
     return(
-       <div className="grid md:grid-cols-2 pb-[103px]">
-            <div className="">
+       <div className="grid md:grid-cols-2 pb-[103px] justify-center items-center lg:mt-[100px]">
+            <div className="flex justify-center p-2">
                 <ContactForm/>
             </div>
-            <div className="flex items-center justify-center">
-                <div className="gap-3 text-left lg:w-[486px] w-[250px]">
-                    <div className="text-2xl font-bold mb-[13px]">
+            <div className="flex items-center justify-center mt-[40px] lg:mt-0">
+                <div className="gap-3 text-left  lg:w-[486px] w-[250px]">
+                    <div className="text-2xl font-bold mb-[13px] ">
                         Contactez-nous
                     </div>
                     <div className="text-[var(--as-muted)] mb-[38px]">
