@@ -49,13 +49,13 @@ export default function TemoignageCarousel() {
     },[api])
 
     return(
-        <div className="relative px-4 pb-12">
+        <div className="relative px-4 mb-[50px]">
             <Carousel
                 setApi={setApi}
             >
-                    <CarouselContent className="-ml-4">
+                    <CarouselContent className="-ml-[40]">
                         {Temoignages.map((temoignage)=>(
-                            <CarouselItem className="lg:basis-1/3 md:basis-1/2 lg:pl-11 pl-4" key={temoignage.nom}>
+                            <CarouselItem className="lg:basis-1/3 md:basis-1/2 lg:pl-[20px] pl-4" key={temoignage.nom}>
                                 <TemoignageCarouselComponentFormat titre={temoignage.titre} profil={temoignage.profil} nom={temoignage.nom} citation={temoignage.citation} />
                             </CarouselItem>
                         ))}
@@ -63,7 +63,7 @@ export default function TemoignageCarousel() {
                     <CarouselPrevious className="text-black"/>
                     <CarouselNext className="text-black"/>
             </Carousel>
-               <div className="absolute bottom-2 left-1/2 z-20 flex -translate-x-1/2 gap-[5px]">
+               <div className="absolute -bottom-[53px] left-1/2 z-20 flex -translate-x-1/2 gap-[5px]">
                     {Array.from({ length: count }).map((_, index) => (
                         <Circle
                             key={index}

@@ -14,7 +14,7 @@ export default function Footer(){
             <div className="lg:px-[138px]  px-[50px]  mb-[38px]">
                 <div className="grid grid-cols-1 lg:grid-cols-4 gap-12 text-white text-left">
                     <div className="flex flex-col gap-4" >
-                        <FooterLogo className="w-[126px] h-[126px]"/>
+                        <FooterLogo className="w-[100px] h-[100px] mb-8"/>
                         <span className="-mt-[30px]">
                             Spécialiste en réparation d'appareils électroniques. 
                             Service professionnel, rapide et de confiance pour 
@@ -27,7 +27,7 @@ export default function Footer(){
                             <img src={linkedIn} className=""/>
                         </div>
                     </div>
-                    <div className="flex flex-col justify-start lg:justify-center gap-[20px] lg:ml-[43px]">
+                    <div className="flex flex-col justify-start lg:justify-start mt-[40px] gap-[20px] lg:ml-[43px]">
                         <div className="font-bold ">Lien rapide</div>
                         <ul className="space-y-[12px]">
                             <li>Acceuil</li>
@@ -36,7 +36,7 @@ export default function Footer(){
                         </ul>
                     
                     </div>
-                <div className="flex flex-col justify-center gap-[20px]">
+                <div className="flex flex-col justify-start mt-[40px] gap-[20px]">
                         <div className="font-bold">Nos services</div>
                         <ul className="space-y-[12px]">
                             <li>Réparation smartphones</li>
@@ -45,7 +45,7 @@ export default function Footer(){
                             <li>Service entreprises</li>
                         </ul>
                     </div>  
-                    <div className="flex flex-col justify-center gap-[12px]">
+                    <div className="flex flex-col justify-start mt-[40px] gap-[12px]">
                         <div className="font-bold">Souscrivez à la newsletter</div>
                         <div className="relative">
                         <Input className="bg-white" placeholder="votre adresse email"/>

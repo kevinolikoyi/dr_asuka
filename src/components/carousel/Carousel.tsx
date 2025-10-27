@@ -114,7 +114,7 @@ export default function CarouselApp(){
                             className={` h-4 cursor-pointer transition-all duration-200 ${
                             current === index
                                 ? "fill-[var(--as-primary)] text-[var(--as-primary)] opacity-100 w-[28px] h-[8px] border-[var(--as-primary)] bg-[var(--as-primary)] rounded-lg "
-                                : "fill-white text-white opacity-50 hover:opacity-80 w-[8px] h-[8px]"
+                                : "fill-white text-white hover:opacity-80 w-[8px] h-[8px]"
                             }`}
                         />
                     ))}

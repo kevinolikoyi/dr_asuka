@@ -1,4 +1,4 @@
-import Logo from "../images/Logo original 1.svg"
+import Logo from "../images/Logo dr asuka.svg"
 
 export default function FooterLogo({className}:{className?:string}){
     return(

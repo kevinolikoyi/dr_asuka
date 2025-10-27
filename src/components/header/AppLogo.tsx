@@ -1,7 +1,10 @@
-import Logo from "../images/LOGO_DR-ASUKA_Plan de travail 1 1.svg"
+import Logo from "@/components/images/Logo Svg.svg"
 
 export default function AppLogo({className}:{className:string}){
     return(
-        <img src={Logo} alt="" className={className}/>
+        <a href="/">
+            <img src={Logo} alt="" className={className}/>
+ 
+        </a>
     )
 }

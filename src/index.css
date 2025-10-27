@@ -5,14 +5,46 @@
 :root {
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
   --font-gilroy: 'Gilroy', var(--font-sans);
+  --font-poppins: 'Poppins', var(--font-sans);
 }
 
 /* helper class (optionnel) */
 .font-gilroy { font-family: var(--font-gilroy); }
+.font-poppins { font-family: var(--font-poppins); }
 @import "tailwindcss";
 @import "tw-animate-css";
 
 /* définir une variable et appliquer au body */
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('./assets/fonts/Gilroy-ExtraBold.otf') format('opentype');
+  font-weight:800 ;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('./assets/fonts/Gilroy-Light.otf') format('opentype');
+  font-weight: lighter;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('./assets/fonts/Poppins-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('./assets/fonts/Poppins-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+   
 
 @custom-variant dark (&:is(.dark *));
 
@@ -56,6 +88,8 @@
 
 :root {
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  --font-gilroy:'Gilroy', sans-serif;
+  --font-gilroy:'Poppins', sans-serif;
   --radius: 0.625rem;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
@@ -141,3 +175,4 @@
 
   
 }
+
