@@ -1,4 +1,4 @@
-import Logo from "@/components/images/Logo Svg.svg"
+import Logo from "@/components/images/Png Header@5x.png"
 
 export default function AppLogo({className}:{className:string}){
     return(
