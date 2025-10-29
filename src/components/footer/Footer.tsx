@@ -30,19 +30,19 @@ export default function Footer(){
                     <div className="flex flex-col justify-start lg:justify-start mt-[40px] gap-[20px] lg:ml-[43px]">
                         <div className="font-bold ">Lien rapide</div>
                         <ul className="space-y-[12px]">
-                            <li>Acceuil</li>
-                            <li>Suivi de réparation</li>
-                            <li>Contact</li>
+                            <li><a href="/" className="hover:text-red-500 transition">Accueil</a></li>
+                            <li><a href="/" className="hover:text-red-500 transition">Suivi de réparation</a></li>
+                            <li><a href="/" className="hover:text-red-500 transition">Contact</a></li>
                         </ul>
                     
                     </div>
                 <div className="flex flex-col justify-start mt-[40px] gap-[20px]">
                         <div className="font-bold">Nos services</div>
                         <ul className="space-y-[12px]">
-                            <li>Réparation smartphones</li>
-                            <li>Réparation ordinateurs</li>
-                            <li>Réparation tablettes</li>
-                            <li>Service entreprises</li>
+                            <li><a href="/" className="hover:text-red-500 transition">Réparation smartphones</a></li>
+                            <li><a href="/" className="hover:text-red-500 transition">Réparation ordinateurs</a></li>
+                            <li><a href="/" className="hover:text-red-500 transition">Réparation tablettes</a></li>
+                            <li><a href="/" className="hover:text-red-500 transition">Service entreprises</a></li>
                         </ul>
                     </div>  
                     <div className="flex flex-col justify-start mt-[40px] gap-[12px]">
