@@ -19,12 +19,12 @@ export default function Contact(){
                         <ContactForm/>
                     </div>
                     <div className="flex items-center justify-center mt-[40px] lg:mt-0">
-                     <div className="relative w-[500px] h-[500px] mb-70">
-                        <div className="bg-[#eaeaea] w-[500px] h-[500px] rounded-full absolute -top-15 left-0 z-0"></div>
+                     <div className="relative w-[350px] h-[350px] lg:w-[500px] lg:h-[500px] mb-70 mt-30 lg:mt-0">
+                        <div className="bg-[#eaeaea] w-[350px] h-[350px] lg:w-[500px] lg:h-[500px]  rounded-full absolute -top-15 left-0 z-0"></div>
                         <img 
                             src={pancarte} 
                             alt="pancarte" 
-                            className="absolute top-0 left-1/2 -translate-x-1/2 z-20 h-200" 
+                            className="absolute top-0 left-1/2 -translate-x-1/2 z-20 lg:h-200" 
                         />
                     </div>
 

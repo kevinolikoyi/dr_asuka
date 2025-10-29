@@ -38,18 +38,18 @@ function Search() {
       {/* Card */}
       <div className="bg-[#ffffff] rounded-lg  w-full max-w-6xl p-6 md:p-8">
         {/* Card Header */}
-        <div className="flex justify-between items-center mb-6">
+        <div className="flex flex-col md:flex-row md:justify-between items-center mb-6">
           <h2 className="text-lg md:text-xl font-semibold text-card-foreground">
             Rechercher votre réparation
           </h2>
-          <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
+          <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen} >
             <DialogTrigger asChild>
               <button className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer">
                 <span>Comment ça marche ?</span>
                 <Info className="w-4 h-4 fill-[var(--as-primary)] text-white" />
               </button>
             </DialogTrigger>
-            <DialogContent className="lg:max-w-4xl font-poppins" showCloseButton={false}>
+            <DialogContent className="lg:max-w-4xl font-poppins mt-10" showCloseButton={false}>
                 <DialogClose className="flex justify-end">
                     <XCircleIcon fill="#E31A1D" color="white" width={"30px"}/>
                 </DialogClose>
@@ -113,7 +113,7 @@ function Search() {
                 />
                 <Button 
                     onClick={handleSearch}
-                    className="bg-[var(--as-primary)] hover:bg-[var(--as-primary)]/90 text-primary-foreground px-6"
+                    className="bg-[var(--as-primary)] hover:bg-[var(--as-primary)]/90 text-primary-foreground hidden md:inline"
                 >
                     Rechercher
                 </Button>
@@ -124,10 +124,12 @@ function Search() {
           </p>
         </div>
 
-        {/* Buttons */}
-        <div className="flex flex-col items-end gap-3">
-         
-        </div>
+        <Button 
+            onClick={handleSearch}
+            className="bg-[var(--as-primary)] hover:bg-[var(--as-primary)]/90 text-primary-foreground md:hidden "
+        >
+            Rechercher
+        </Button>
       </div>
     </div>
   );
