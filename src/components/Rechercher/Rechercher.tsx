@@ -33,6 +33,7 @@ function Search() {
         <p className="text-muted-foreground text-sm md:text-base">
           Suivez l'avancement de votre réparation en temps réel
         </p>
+        <a href="/processus" className="text-sm text-[var(--as-primary)]">Comprendre le processus de réparation</a >
       </div>
 
       {/* Card */}
