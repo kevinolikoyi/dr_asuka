@@ -2,7 +2,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import ecran from '@/components/images/ecran_casse.png'
 import charniere from '@/components/images/charniere.png'
 import carte from '@/components/images/carte.png'
-import bloc from '@/components/images/bloc.png'
 import processeur from '@/components/images/processeur.png'
 
 export default function Diagnostic () {
