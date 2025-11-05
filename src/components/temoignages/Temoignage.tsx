@@ -10,7 +10,7 @@ export type Temoignage = {
 export default function Temoignage() {
    
     return(
-        <section className="bg-[var(--as-black)] text-white py-[51px] px-12 flex flex-col items-center mt-12 ">
+        <section className="bg-[var(--as-black)] text-white py-[51px] px-12 flex flex-col items-center mt-12 " id="temoignages">
             <div className="w-full flex flex-col items-center px-4">
                 <h2 className="text-2xl md:text-3xl font-medium text-center">
                     Nos clients <span className="text-[var(--as-primary)]">témoignent</span>

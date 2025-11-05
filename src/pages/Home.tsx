@@ -1,3 +1,4 @@
+import Astuces from "@/components/astuces/Astuces";
 import CarouselApp from "@/components/carousel/Carousel";
 import Contact from "@/components/contact/Contact";
 import Footer from "@/components/footer/Footer";
@@ -16,6 +17,7 @@ export default function Home(){
         <Pourquoi/>
         <Temoignage/>
         <Solution/>
+        <Astuces/>
         <Contact/>
         <Footer/>
     </>

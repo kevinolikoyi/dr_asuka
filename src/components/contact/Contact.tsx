@@ -3,7 +3,7 @@ import pancarte from "@/components/images/Pancarte.png"
 
 export default function Contact(){
     return(
-        <div className="flex flex-col items-center">
+        <div className="flex flex-col items-center" id="contact">
             <div className="lg:max-w-[486px] max-w-[339px]">
                  <div className="text-3xl font-bold mb-[13px] ">
                     Contactez-nous

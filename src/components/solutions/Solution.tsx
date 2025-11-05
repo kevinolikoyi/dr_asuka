@@ -109,7 +109,7 @@ export default function Solution(){
         })
     },[api])
     return(
-        <section style={{backgroundImage:`url(${image})`}} className="bg-cover bg-bottom">
+        <section style={{backgroundImage:`url(${image})`}} className="bg-cover bg-bottom" id="solution">
             <div className="flex flex-col pt-[153px] pb-[153px] items-center">
                 <div className="mb-[39px] lg:w-[647px] px-[70px] flex flex-col items-center gap-[13px] ">
                     <div className="font-bold text-3xl">Solutions pour <span className="text-[var(--as-primary)]">entreprises</span></div>

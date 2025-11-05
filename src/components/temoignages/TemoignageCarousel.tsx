@@ -3,6 +3,7 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 import TemoignageCarouselComponentFormat from "./TemoigeCarouselComponentFormat";
 import type { Temoignage } from "./Temoignage";
 import image from "@/components/images/6a0d1f0160f46a39bd78a1731f3f561124c46a69.png"
+import rappeur from "@/components/images/dac.jpg"
 import { Circle } from "lucide-react";
 
 
@@ -10,9 +11,9 @@ export default function TemoignageCarousel() {
      const Temoignages:Temoignage[]=[
         {
             citation:"Service excellent ! Mon iPhone a été réparé en 24h, comme neuf !",
-            profil:image,
-            titre:"CEO",
-            nom:"John BILL"
+            profil:rappeur,
+            titre:"Rappeur",
+            nom:"DAC"
         },
          {
             citation:"Très professionnel, prix transparent. Je recommande vivement.",

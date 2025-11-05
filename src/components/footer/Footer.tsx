@@ -29,20 +29,24 @@ export default function Footer(){
                     </div>
                     <div className="flex flex-col justify-start lg:justify-start mt-[40px] gap-[20px] lg:ml-[43px]">
                         <div className="font-bold ">Lien rapide</div>
-                        <ul className="space-y-[12px]">
+                        <ul className="space-y-[6px]">
                             <li><a href="/" className="hover:text-red-500 transition">Accueil</a></li>
-                            <li><a href="/" className="hover:text-red-500 transition">Suivi de réparation</a></li>
-                            <li><a href="/" className="hover:text-red-500 transition">Contact</a></li>
+                            <li><a href="#services" className="hover:text-red-500 transition">Service de réparation</a></li>
+                            <li><a href="#pourquoi" className="hover:text-red-500 transition">Pourquoi-nous ?</a></li>
+                            <li><a href="#temoignages" className="hover:text-red-500 transition">Témoignages</a></li>
+                            <li><a href="#solution" className="hover:text-red-500 transition">Solutions entreprises</a></li>  
+                            <li><a href="#contact" className="hover:text-red-500 transition">Contact</a></li>
+                            <li><a href="/suivi" className="hover:text-red-500 transition">Suivi de réparation</a></li>
                         </ul>
                     
                     </div>
                 <div className="flex flex-col justify-start mt-[40px] gap-[20px]">
                         <div className="font-bold">Nos services</div>
                         <ul className="space-y-[12px]">
-                            <li><a href="/" className="hover:text-red-500 transition">Réparation smartphones</a></li>
-                            <li><a href="/" className="hover:text-red-500 transition">Réparation ordinateurs</a></li>
-                            <li><a href="/" className="hover:text-red-500 transition">Réparation tablettes</a></li>
-                            <li><a href="/" className="hover:text-red-500 transition">Service entreprises</a></li>
+                            <li>Réparation smartphones</li>
+                            <li>Réparation ordinateurs</li>
+                            <li>Réparation tablettes</li>
+                            <li>Autres</li>
                         </ul>
                     </div>  
                     <div className="flex flex-col justify-start mt-[40px] gap-[12px]">
