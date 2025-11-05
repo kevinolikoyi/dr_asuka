@@ -3,7 +3,6 @@ import ServicesComponentFormat from "./servicesComponentFormat";
 import phone from "@/components/images/phone.svg"
 import tablet from "@/components/images/smartphone rouge 1.svg"
 import imac from "@/components/images/imac.svg"
-import { MonitorSmartphone } from "lucide-react";
 type component = {
     number:string
     title:string
