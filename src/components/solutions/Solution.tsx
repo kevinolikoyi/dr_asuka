@@ -116,10 +116,10 @@ export default function Solution(){
                     <div className="text-[var(--as-muted)] lg:w-[485px] ">Des formules d'abonnement adaptées à vos besoins professionnels. Maintenance, réparation et support technique pour tous vos appareils.</div>
                 </div>
               
-             <div className="w-full overflow-x-auto py-2 px-[70px] hidden md:flex">
-                <div className="flex gap-4 px-4 lg:grid lg:grid-cols-4 lg:gap-4 lg:px-0">
+             <div className="w-full overflow-x-auto py-2 px-[70px] hidden lg:flex md:justify-center">
+                <div className="gap-6 px-4 lg:grid lg:grid-cols-4 lg:px-0">
                     {Packages.map((pack) => (
-                        <div key={pack.titre} className="flex flex-col justify-end">
+                        <div key={pack.titre} className="flex flex-col justify-end ">
                             <PackagesFormat
                                 titre={pack.titre}
                                 description={pack.description}
@@ -134,7 +134,7 @@ export default function Solution(){
                     ))}
                 </div>       
              </div>
-             <div className="w-full py-2 items-center relative md:hidden">
+             <div className="w-full py-2 items-center relative lg:hidden">
                     <Carousel
                         setApi={setApi}
                     >
@@ -156,7 +156,7 @@ export default function Solution(){
                             ))}
                         </CarouselContent>
                     </Carousel>
-                    <div className="absolute -bottom-2 left-1/2 z-20 flex -translate-x-1/2 gap-[5px]">
+                    <div className="absolute -bottom-4 left-1/2 z-20 flex -translate-x-1/2 gap-[5px] ">
                         {Array.from({ length: count }).map((_, index) => (
                             <Circle
                                 key={index}
@@ -166,7 +166,7 @@ export default function Solution(){
                                 className={`h-4 cursor-pointer transition-all duration-200 ${
                                     current === index
                                         ? "fill-[var(--as-primary)] text-[var(--as-primary)] opacity-100 w-[28px] h-[8px] border-[var(--as-primary)] bg-[var(--as-primary)] rounded-lg"
-                                        : "fill-black text-black opacity-50 hover:opacity-80 w-[8px] h-[8px]"
+                                        : "fill-black text-black hover:opacity-80 w-[8px] h-[8px]"
                                 }`}
                             />
                         ))}

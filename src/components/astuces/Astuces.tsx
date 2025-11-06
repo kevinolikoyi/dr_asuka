@@ -20,6 +20,7 @@ interface Tip {
   description: string;
   tips: string[];
   color: string;
+  hover?:string;
 }
 
 const Astuces: React.FC = () => {
@@ -46,7 +47,7 @@ const Astuces: React.FC = () => {
         "Réduisez la luminosité de l'écran",
         "Fermez les applications en arrière-plan"
       ],
-      color: "from-green-500 to-emerald-600"
+      color: "bg-[var(--as-black)]",
     },
     {
       id: 2,
@@ -61,7 +62,7 @@ const Astuces: React.FC = () => {
         "Placez dans du riz pendant 24-48h",
         "Consultez un professionnel rapidement"
       ],
-      color: "from-blue-500 to-cyan-600"
+      color: "bg-[var(--as-black)]"
     },
     {
       id: 3,
@@ -76,7 +77,7 @@ const Astuces: React.FC = () => {
         "Évitez l'exposition directe au soleil",
         "Utilisez un support ventilé si nécessaire"
       ],
-      color: "from-orange-500 to-red-600"
+      color: "bg-[var(--as-black)]"
     },
     {
       id: 4,
@@ -91,7 +92,7 @@ const Astuces: React.FC = () => {
         "Utilisez un antivirus performant",
         "Défragmentez le disque dur (HDD uniquement)"
       ],
-      color: "from-purple-500 to-pink-600"
+      color: "bg-[var(--as-black)]"
     },
     {
       id: 5,
@@ -106,7 +107,8 @@ const Astuces: React.FC = () => {
         "Méfiez-vous des emails suspects (phishing)",
         "Installez uniquement des applications de confiance"
       ],
-      color: "from-indigo-500 to-blue-600"
+      color: "bg-[var(--as-black)]",
+      hover:"bg-["
     },
     {
       id: 6,
@@ -121,7 +123,7 @@ const Astuces: React.FC = () => {
         "Écran qui scintille ou présente des lignes",
         "Redémarrages intempestifs fréquents"
       ],
-      color: "from-red-500 to-rose-600"
+      color: "bg-[var(--as-black)]"
     }
   ];
 
@@ -135,7 +137,7 @@ const Astuces: React.FC = () => {
         {/* Header */}
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold text-gray-900 mb-4">
-            Astuces & <span className="text-red-600">Conseils</span>
+          Astuces & <span className="text-[var(--as-primary)]">Conseils</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             Des conseils d'experts pour prolonger la durée de vie de vos appareils 
@@ -151,7 +153,7 @@ const Astuces: React.FC = () => {
               onClick={() => setSelectedCategory(cat.id as any)}
               className={`flex items-center gap-2 px-6 py-3 rounded-full font-medium transition-all duration-300 ${
                 selectedCategory === cat.id
-                  ? 'bg-red-600 text-white shadow-lg shadow-red-500/30 scale-105'
+                  ? 'bg-[var(--as-primary)] text-white shadow-lg shadow-red-500/30 scale-105'
                   : 'bg-white text-gray-700 hover:bg-gray-100 shadow-md'
               }`}
             >
@@ -170,42 +172,49 @@ const Astuces: React.FC = () => {
   }`}
 >
   {filteredTips.map((tip, index) => (
-    <div
-      key={tip.id}
-      className="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden hover:-translate-y-2 max-w-sm mx-auto"
-      style={{ animationDelay: `${index * 100}ms` }}
-    >
-      {/* Header coloré */}
-      <div className={`bg-gradient-to-r ${tip.color} p-6 text-white relative overflow-hidden`}>
-        <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16"></div>
-        <div className="relative z-10 flex items-start gap-4">
-          <div className="bg-white/20 backdrop-blur-sm p-3 rounded-xl">
-            {tip.icon}
-          </div>
-          <div className="flex-1">
-            <h3 className="text-xl font-bold mb-2">{tip.title}</h3>
-            <p className="text-sm text-white/90">{tip.description}</p>
-          </div>
-        </div>
+  <div
+  key={tip.id}
+  className="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden hover:-translate-y-2 max-w-sm mx-auto"
+  style={{ animationDelay: `${index * 100}ms` }}
+>
+  {/* Header coloré */}
+  <div
+    className={` ${tip.color} p-6 text-white relative overflow-hidden transition-colors duration-300 group-hover:bg-[var(--as-primary)]`}
+  >
+    <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16"></div>
+    <div className="relative z-10 flex items-start gap-4">
+      <div className="bg-white/20 backdrop-blur-sm p-3 rounded-xl">
+        {tip.icon}
       </div>
-      {/* Contenu */}
-      <div className="p-6">
-        <ul className="space-y-3">
-          {tip.tips.map((item, idx) => (
-            <li key={idx} className="flex items-start gap-3 group/item">
-              <ChevronRight className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5 group-hover/item:translate-x-1 transition-transform" />
-              <span className="text-sm text-gray-700 leading-relaxed text-left">{item}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
-      {/* Footer */}
-      <div className="px-6 pb-6">
-        <button className="w-full bg-gray-100 hover:bg-red-600 text-gray-700 hover:text-white font-semibold py-3 rounded-lg transition-all duration-300 group-hover:shadow-lg">
-          En savoir plus
-        </button>
+      <div className="flex-1">
+        <h3 className="text-xl font-bold mb-2">{tip.title}</h3>
+        <p className="text-sm text-white/90">{tip.description}</p>
       </div>
     </div>
+  </div>
+
+  {/* Contenu */}
+  <div className="p-6">
+    <ul className="space-y-3">
+      {tip.tips.map((item, idx) => (
+        <li key={idx} className="flex items-start gap-3 group/item">
+          <ChevronRight className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5 group-hover/item:translate-x-1 transition-transform" />
+          <span className="text-sm text-gray-700 leading-relaxed text-left">
+            {item}
+          </span>
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  {/* Footer */}
+  <div className="px-6 pb-6">
+    <button className="w-full bg-gray-100 hover:bg-red-600 text-gray-700 hover:text-white font-semibold py-3 rounded-lg transition-all duration-300 group-hover:shadow-lg">
+      En savoir plus
+    </button>
+  </div>
+</div>
+
   ))}
 </div>
         {/* CTA Section */}

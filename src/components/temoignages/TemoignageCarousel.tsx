@@ -2,7 +2,9 @@ import { useEffect, useState } from "react";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from "../ui/carousel";
 import TemoignageCarouselComponentFormat from "./TemoigeCarouselComponentFormat";
 import type { Temoignage } from "./Temoignage";
-import image from "@/components/images/6a0d1f0160f46a39bd78a1731f3f561124c46a69.png"
+import etudiant from "@/components/images/etudiant.jpg"
+import cadnel from "@/components/images/cadnel.jpg"
+import jean from "@/components/images/jean.jpg"
 import rappeur from "@/components/images/dac.jpg"
 import { Circle } from "lucide-react";
 
@@ -16,22 +18,22 @@ export default function TemoignageCarousel() {
             nom:"DAC"
         },
          {
-            citation:"Très professionnel, prix transparent. Je recommande vivement.",
-            profil:image,
+            citation:"Pour avoir bénéfier des services de DR ASUKA, je peux confirmer la fiabilité et le professionnalise dont ils font part.",
+            profil:cadnel,
             titre:"CEO",
-            nom:"Pierre Martin"
+            nom:"Cadnel Tossou"
         },
         {
-            citation:"Équipe sympathique et compétente. Mon ordinateur portable fonctionne parfaitement.",
-            profil:image,
-            titre:"CEO",
-            nom:"Sophie Leroy"
+            citation:"Pour moi Dr Asuka est sans doute l'un des meilleurs services de réparations d'appareils électroniques sur le marché aujourd'hui.",
+            profil:jean,
+            titre:"Cadre",
+            nom:"Jean-Eudes"
         },
           {
-            citation:"Équipe sympathique et compétente. Mon ordinateur portable fonctionne parfaitement.",
-            profil:image,
-            titre:"CEO",
-            nom:"Sophie Leroy"
+            citation:"Dr Asuka L'un des services de réparation les plus efficaces au Bénin",
+            profil:etudiant,
+            titre:"Etudiant",
+            nom:"Sèdjro J. Hougni"
         },
         
     ]
@@ -53,6 +55,7 @@ export default function TemoignageCarousel() {
         <div className="relative px-4 mb-[50px]">
             <Carousel
                 setApi={setApi}
+                className="md:max-w-[1000px] max-w-[300px]"
             >
                     <CarouselContent className="-ml-0">
                         {Temoignages.map((temoignage)=>(

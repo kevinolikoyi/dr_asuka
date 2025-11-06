@@ -31,7 +31,7 @@ export default function Pourquoi(){
     ]
     return(
         <div className="grid grid-cols-1 lg:grid-cols-2 " id='pourquoi'>
-            <div className='lg:pl-[90px] px-9 flex flex-col lg:items-start items-center lg:text-left text-center  pb-[137px] px-4 lg:px-0 gap-[40px]'>
+            <div className=' flex flex-col items-center lg:text-left text-center  px-4 gap-[40px]'>
                  <div className='flex flex-col items-center gap-[13px]'>
                     <div className="text-3xl font-bold">Pourquoi <span className="text-[var(--as-primary)]">choisir</span>  Docteur Asuka ? </div>
                     <div className="text-[var(--as-muted)] text-sm">Notre engagement : un service de qualité, transparent et rapide</div>

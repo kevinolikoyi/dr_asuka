@@ -45,7 +45,7 @@ export default function services(){
                 <div className="text-4xl font-bold w-full">Nos <span className="text-[var(--as-primary)]">services</span> de réparation</div>
                 <div className="text-[var(--as-muted)] mt-4 inline w-full">Nous intervenons sur tous types d'appareils électroniques avec des pièces de qualité.</div>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[125px] mt-[75px] items-stretch">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[125px] mt-[75px] ">
                 {components.map((component)=>(
                     <ServicesComponentFormat title={component.title} icon={component.icon} number={component.number} description={component.description}/>
                 ))}
