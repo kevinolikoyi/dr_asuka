@@ -133,9 +133,9 @@ const Astuces: React.FC = () => {
 
   return (
     <section className="py-20 px-5 bg-gradient-to-b from-gray-50 to-white">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-7xl mx-auto flex flex-col items-center">
         {/* Header */}
-        <div className="text-center mb-12">
+        <div className="text-center mb-12 max-w-[350px] ">
           <h2 className="text-4xl font-bold text-gray-900 mb-4">
           Astuces & <span className="text-[var(--as-primary)]">Conseils</span>
           </h2>
@@ -218,7 +218,7 @@ const Astuces: React.FC = () => {
   ))}
 </div>
         {/* CTA Section */}
-        <div className="mt-16 bg-gradient-to-r from-red-600 to-red-700 rounded-3xl p-8 md:p-12 text-center text-white relative overflow-hidden">
+        <div className="mt-16 bg-gradient-to-r from-red-600 to-red-700 rounded-3xl p-8 md:p-12 text-center text-white relative overflow-hidden w-full">
           <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32"></div>
           <div className="absolute bottom-0 left-0 w-48 h-48 bg-white/10 rounded-full -ml-24 -mb-24"></div>
           
