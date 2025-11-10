@@ -8,7 +8,7 @@ import { Circle } from "lucide-react";
 export type Package = {
     titre:string
     description:string
-    prix:string
+    prix:number
     periode:string
     condition:string
     poste?:string
@@ -24,7 +24,7 @@ export default function Solution(){
         {
             titre:"Formule Découverte",
             description:"Essayez nos services gratuitement pendant 2 semaines !",
-            prix:"0 FCFA",
+            prx:0,
             periode:"/ pour 2 semaines",
             condition:"Sans engagement – Découvrez notre savoir-faire avant tout contrat",
             details:{
@@ -40,7 +40,7 @@ export default function Solution(){
         {
             titre:"PACK SAFE PRO",
             description:"La solution économique pour un parc informatique toujours opérationnel.",
-            prix:"140.000 FCFA",
+            prix:140000,
             periode:"/ mois",
             condition:"2 semaines d’essai gratuit pour les nouveaux clients",
             poste:"jusqu'à 20 postes",
@@ -60,7 +60,7 @@ export default function Solution(){
         {
             titre:"PACK SAFE BUSINESS",
             description:"L’offre de performance pour les entreprises qui ne tolèrent aucun arrêt.",
-            prix:"350.000 FCFA",
+            prix:350000,
             periode:"/ mois",
             condition:"2 semaines d’essai gratuit pour les nouveaux clients",
             poste:"Jusqu’à 50 postes",
@@ -79,7 +79,7 @@ export default function Solution(){
          {
             titre:"PACK SAFE PREMIUM",
             description:"L’externalisation totale pour une continuité garantie.",
-            prix:"750.000 FCFA",
+            prix:750000,
             periode:"/ mois",
             condition:"2 semaines d’essai gratuit pour les nouveaux clients",
             poste:"Jusqu’à 100 postes ",

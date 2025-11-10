@@ -18,9 +18,9 @@ export default function PackagesFormat({titre, description, prix, periode, condi
                 <CardContent className="grid gap-[20px] text-left mt-[56px]">
                     <CardTitle className="font-bold">{titre}</CardTitle>
                     <CardDescription>{description}</CardDescription>
-                    <div className="text-2xl text-[var(--as-primary)] font-bold">{prix}<span className="text-sm font-light">{periode}</span></div>
+                    <div className="text-2xl text-[var(--as-primary)] font-bold">{prix?.toLocaleString('fr-FR') ?? 0} FCFA<span className="text-sm font-light">{periode}</span></div>
                     <div className="font-extrabold ">{condition}</div>
-                    <ButtonSelectionner/>
+                    <ButtonSelectionner prix={prix} pack={titre}/>
                     <div>
                         <div className="font-bold">{details.title}</div>
                         <div className="ml-2 grid ">
