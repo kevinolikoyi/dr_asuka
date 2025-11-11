@@ -17,7 +17,7 @@ export default function ButtonSelectionner({prix, pack}:{prix:number, pack:strin
                 </DialogClose>
               <DialogHeader className="flex items-center">
                 <DialogDescription className="text-muted-foreground mb-1">
-                    Vous souscrivez au pack <span className="text-[var(--as-primary)]">{pack}</span>
+                    Vous souscrivez au pack {pack}
                 </DialogDescription>
                 <DialogTitle className="text-2xl md:text-3xl font-bold text-[var(--as-primary)]">
                   Selectionner mode de paiement
