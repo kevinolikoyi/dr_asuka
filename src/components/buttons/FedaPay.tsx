@@ -1,4 +1,4 @@
-import React, { Component } from 'react';
+import { Component } from 'react';
 import { FedaCheckoutButton } from 'fedapay-reactjs';
 import FedaPayLogo from "@/components/images/Logo-Fedapay-light-resize_ub1uhn.png";
 
@@ -7,6 +7,27 @@ type FedaPayProps = {
   description?: string;
 };
 
+declare global {
+  interface Window {
+    FedaPay?: {
+      DIALOG_DISMISSED: string;
+      [key: string]: unknown; // au cas où d'autres propriétés existent
+    };
+  }
+}
+
+interface Transaction {
+  id?: number;
+  amount?: number;
+  currency?: string;
+  status?: string;
+  [key: string]: unknown;
+}
+
+interface FedaPayResponse {
+  reason: string;
+  transaction?: Transaction;
+}
 export default class FedaPay extends Component<FedaPayProps> {
   PUBLIC_KEY = 'pk_sandbox_Qj9ZRla_JPsAuGsmxq37iZ9Z';
 
@@ -27,9 +48,9 @@ export default class FedaPay extends Component<FedaPayProps> {
         class: 'btn btn-primary',
         text: `<img src=${FedaPayLogo} alt="" class="w-[100px] py-6" />`
       },
-      onComplete(resp) {
+      onComplete(resp:FedaPayResponse) {
         const FedaPay = window['FedaPay'];
-        if (resp.reason === FedaPay.DIALOG_DISMISSED) {
+        if (resp.reason === FedaPay?.DIALOG_DISMISSED) {
           alert('Vous avez fermé la boite de dialogue');
         } else {
           alert('Transaction terminée: ' + resp.reason);

@@ -24,7 +24,7 @@ export default function Solution(){
         {
             titre:"Formule Découverte",
             description:"Essayez nos services gratuitement pendant 2 semaines !",
-            prx:0,
+            prix:0,
             periode:"/ pour 2 semaines",
             condition:"Sans engagement – Découvrez notre savoir-faire avant tout contrat",
             details:{
