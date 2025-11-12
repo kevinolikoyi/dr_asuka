@@ -54,9 +54,13 @@ export default class FedaPay extends Component<FedaPayProps> {
           alert('Vous avez fermé la boite de dialogue');
         } else {
           alert('Transaction terminée: ' + resp.reason);
+
+          if(resp.transaction?.status==='approved'){
+            alert('Paiement effectué avec succès ! Transaction ID: ' + resp.transaction.id);
+          }
         }
 
-        console.log(resp.transaction);
+        console.log(resp);
       }
     };
 

@@ -11,7 +11,7 @@ import { ArrowRight } from "lucide-react";
 export default function Footer(){
    return(
         <div className="bg-[var(--as-black)] flex flex-col py-[44px] text-white w-full">
-            <div className="flex justify-center mb-[38px]">
+            <div className="flex justify-center mb-[38px] lg:px-[82px]">
                 <div className="grid grid-cols-1  lg:grid-cols-4 gap-2 text-white text-center lg:text-left max-w-[1400px]">
                     <div className="flex flex-col gap-4 items-center lg:items-start max-w-[400px]" >
                         <FooterLogo className="w-[100px] h-[100px] mb-8"/>
@@ -63,7 +63,7 @@ export default function Footer(){
            </div>
            
            <Separator/>
-         <div className="flex flex-col items-center lg:flex-row lg:justify-between lg:items-center lg:mt-[46px] my-[48px] max-w-[1400px] mx-auto gap-[20px] w-full text-center lg:text-left">
+         <div className="flex flex-col items-center lg:flex-row lg:justify-between mx-auto lg:mt-[46px] my-[48px] max-w-[1400px] lg:px-[82px] gap-[20px] w-full text-center lg:text-left">
             <div>&copy; 2025 <span className="font-bold">Dr Asuka</span>. Tous droits réservés.</div>
             <ul className="flex flex-col items-center lg:flex-row lg:space-x-[20px] space-y-[5px] lg:space-y-0">
                 <li>Mentions légales</li>

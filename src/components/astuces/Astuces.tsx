@@ -257,8 +257,8 @@ const Astuces: React.FC = () => {
               <h4 className="font-bold text-yellow-900 mb-2">⚠️ Important</h4>
               <p className="text-sm text-yellow-800 leading-relaxed">
                 Ces astuces sont des recommandations générales. En cas de problème grave ou de doute, 
-                consultez immédiatement un professionnel pour éviter d'endommager davantage votre appareil. 
-                Dr Asuka propose un <strong>diagnostic gratuit</strong> pour tous vos appareils.
+                consultez immédiatement Dr Asuka pour éviter d'endommager davantage votre appareil. 
+                Nous proposons un <strong>diagnostic gratuit</strong> pour tous vos appareils.
               </p>
             </div>
           </div>
